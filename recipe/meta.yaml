@@ -3,7 +3,7 @@
 
 package:
   name: r-suppdists
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7fbc0881948841bed1915cd5b998164167b1a265da6d955a8e85a1fcb3dea926
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
